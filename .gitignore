@@ -1,0 +1,25 @@
+# Match exports, browser profiles and diagnostics
+private/
+*.csv
+*.har
+*.log
+browser-profile/
+chrome-profile/
+storage-state*.json
+storageState*.json
+
+# Local credentials and packaged extensions
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.crx
+*.zip
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

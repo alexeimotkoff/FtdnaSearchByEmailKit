@@ -1,0 +1,9 @@
+#ftdna-email-notice {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1440px;
+  margin: 8px auto;
+  padding: 8px 24px;
+  color: #713a13;
+  font: inherit;
+}

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FTDNA — поиск по email",
+  "description": "Находит людей по полному email в штатном поле Search на странице Family Finder Matches.",
+  "version": "1.1.0",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["https://www.familytreedna.com/my/familyfinder/matches*"],
+      "js": ["report.js", "results.js", "search.js"],
+      "css": ["search.css"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}
